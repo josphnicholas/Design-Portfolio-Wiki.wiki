@@ -1,3 +1,4 @@
-## ## ## About
+## About
+My name is Joseph Nicholas, a highly motivated 20 year-old ICT and Media Design student with a passion for UI/UX design and Front End Development. Skilled in web design, prototyping, and research analysing. Eager and always curious to learn new things.
 
-## ## ## Content
+## Content
