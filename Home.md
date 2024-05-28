@@ -6,3 +6,4 @@ My name is Joseph Nicholas, a highly motivated 20 year-old ICT and Media Design 
 * [Pixel Playground Prototype](https://github.com/josphnicholas/Portfolio/wiki/Pixel-Playground-Prototype)
 * [App Logo](https://github.com/josphnicholas/Portfolio/wiki/App-Logo)
 * [3D Modelling](https://github.com/josphnicholas/Portfolio/wiki/3D-Modelling)
+* [Online Shop Prototype](https://github.com/josphnicholas/Design-Portfolio-Wiki/wiki/Online-Shop-Prototype)
