@@ -8,4 +8,4 @@ My name is Joseph Nicholas, a highly motivated 21 year-old ICT and Media Design 
 * [3D Modelling](https://github.com/josphnicholas/Portfolio/wiki/3D-Modelling)
 * [Online Shop Prototype](https://github.com/josphnicholas/Design-Portfolio-Wiki/wiki/Online-Shop-Prototype)
 * [T-shirt Design](https://github.com/josphnicholas/Design-Portfolio-Wiki/wiki/T%E2%80%90shirt-Designing)
-* [Shitty Robot](https://github.com/josphnicholas/Design-Portfolio-Wiki/wiki/'Shitty-Robot')
+* ['Shitty Robot'](https://github.com/josphnicholas/Design-Portfolio-Wiki/wiki/'Shitty-Robot')
